@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Clerk back repro",
+    "slug": "clerk-expo-android-back-repro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.example.clerkbackrepro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "@clerk/expo",
+      "@clerk/expo-native-components"
+    ],
+    "scheme": "clerkbackrepro",
+    "platforms": [
+      "android"
+    ]
+  }
+}
